@@ -8,7 +8,9 @@ Guess a level on the main or extended list. The table will show the placement an
 - Yellow - Within 50 spots or 50 million IDs of the correct level
 - Red - More than 50 spots or 50 million IDs away
 
-## Third Party Credits/Licenses
+https://kalavian112.github.io/Pointercratle/
+
+### Third Party Credits/Licenses
 
 Font used: Quicksand
 
