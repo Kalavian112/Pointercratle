@@ -7,3 +7,11 @@ Guess a level on the main or extended list. The table will show the placement an
 - Cyan - Within 5 spots or 5 million IDs of the correct level
 - Yellow - Within 50 spots or 50 million IDs of the correct level
 - Red - More than 50 spots or 50 million IDs away
+
+## Third Party Credits/Licenses
+
+Font used: Quicksand
+
+Copyright 2011 The Quicksand Project Authors (https://github.com/andrew-paglinawan/QuicksandFamily), with Reserved Font Name “Quicksand”.
+
+Open Font License: https://openfontlicense.org
