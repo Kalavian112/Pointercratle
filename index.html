@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Pointercratle</title>
+		<link rel="stylesheet" href="style.css" type="text/css">
+	</head>
+	<body>
+		<div id="message-box">
+			<div id="message-text">Loading Levels...</div>
+			<div id="message-button" onClick="messageBox.style.display = 'none';">Close</div>
+		</div>
+		<div id="main-container">
+			<div id="game-title">Pointercratle</div>
+			<p class="game-description">Guess a level on the main or extended list. The table will show your guess' position and ID, as well as the direction and approximate distance to the correct answer.</p>
+			<p class="game-description">A new level is randomly chosen every time the page is reloaded.</p>
+			<div id="guess-container">
+				<input name="level-guess" id="level-guess-input" type="text" aria-label="Guess a level" placeholder="Guess a level" />
+				<div id="level-guess-button" onClick="guessLevel();">Guess</div>
+			</div>
+			<div id="levels-guessed-title">Guesses: 0</div>
+			<table id="levels-guessed">
+				<tr><th>Level Name</th><th>Position</th><th>ID</th></tr>
+			</table>
+			</div>
+		</div>
+		<script src="main.js"></script>
+		<script src="getlevels.js"></script>
+	</body>
+</html>
